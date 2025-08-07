@@ -1,0 +1,19 @@
+{
+  "name": "feedback-collector",
+  "version": "1.0.0",
+  "description": "A simple web application that collects user feedback using Node.js, Express, and JSON for storage. Built using EJS templates and basic styling.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}

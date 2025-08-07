@@ -1,0 +1,62 @@
+
+body{
+     background-image: url("image.png");
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:500px;
+    width:400px;
+    border: solid black 2px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background-color: rgb(188, 235, 219);
+   }
+.item-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   
+    
+}
+#name{
+    height: 30px;
+    width:200px;
+    }
+#email{
+     height: 30px;
+    width:200px;
+}
+#rating{
+     height: 30px;
+    width:200px;
+}
+#message{
+     height: 30px;
+    width:200px;
+}
+button{
+    height:30px;
+    width:80px;
+    
+}
+#anonymous{
+    height: 20px;
+    width:20px;
+}
+#intro{
+    color: rgba(31, 23, 15, 0.658);
+    background-color: bisque;
+    
+}
+.tq-container{
+    display: flex;
+    
+    justify-content: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: bold;
+    font-size: 2rem;
+    height: 100vh;
+}
